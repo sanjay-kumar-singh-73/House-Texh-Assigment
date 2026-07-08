@@ -1,7 +1,9 @@
 export type RootStackParamList = {
-  BottomTabs: undefined;
+  Splash: undefined;
+  Main: undefined;
+
   Detail: {
-    id: string;
+    movieId: string;
   };
 };
 

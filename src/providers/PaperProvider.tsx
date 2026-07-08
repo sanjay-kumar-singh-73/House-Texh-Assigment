@@ -3,7 +3,7 @@ import {
   Provider as PaperProvider,
 } from "react-native-paper";
 
-import { paperTheme } from "@/theme/paperTheme";
+import { paperTheme } from "../theme/paperTheme";
 
 interface Props {
   children: React.ReactNode;

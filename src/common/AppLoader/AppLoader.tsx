@@ -6,7 +6,7 @@ import {
   StyleSheet,
 } from "react-native";
 
-import { Colors } from "@/theme";
+import { Colors } from "../../theme";
 
 const AppLoader = () => {
   return (

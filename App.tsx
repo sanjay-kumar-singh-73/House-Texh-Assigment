@@ -22,13 +22,16 @@
 
 import React from "react";
 
-import { AppProviders } from "@/providers";
+// import { AppProviders } from "@/providers";
+import { AppProviders } from "./src/providers";
 
-import { RootNavigator } from "@/navigation";
+// import { RootNavigator } from "@/navigation";
+import { RootNavigator } from "./src/navigation";
 
-import { useAppFonts } from "@/hooks/useAppFonts";
+import { useAppFonts } from "./src/hooks/useAppFonts";
 
-import AppLoader from "@/components/common/AppLoader";
+// import AppLoader from "@/components/common/AppLoader";
+import AppLoader from "./src/common/AppLoader";
 
 export default function App() {
 

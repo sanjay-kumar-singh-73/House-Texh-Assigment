@@ -22,14 +22,15 @@ import {
     Radius,
     Shadows,
     Spacing,
-} from "@/theme";
+} from "../theme";
 
 import {
     moderateScale,
     verticalScale,
-} from "@/utils/responsive";
+} from "../utils/responsive";
 
-import AppText from "@/components/common/AppText";
+// import AppText from "./components/common/AppText";
+import AppText from "../common/AppText";
 
 const ICONS = {
     Home: "home",

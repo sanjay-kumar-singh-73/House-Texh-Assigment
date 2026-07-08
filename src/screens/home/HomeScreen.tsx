@@ -1,8 +1,8 @@
 import React from "react";
 
-import ScreenWrapper from "@/components/common/ScreenWrapper";
+import ScreenWrapper from "../../common/ScreenWrapper";
 
-import AppText from "@/components/common/AppText";
+import AppText from "../../common/AppText";
 
 export default function HomeScreen() {
 

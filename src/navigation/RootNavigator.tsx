@@ -1,13 +1,48 @@
-<GestureHandlerRootView>
+import React from "react";
 
-    <SafeAreaProvider>
+import { NavigationContainer } from "@react-navigation/native";
 
-        <NavigationContainer>
+import {
+  GestureHandlerRootView,
+} from "react-native-gesture-handler";
 
-            <AppStack />
+import {
+  SafeAreaProvider,
+} from "react-native-safe-area-context";
+
+import { StatusBar } from "expo-status-bar";
+
+import AppStack from "./AppStack";
+
+import { NavigationTheme } from "./navigationTheme";
+
+import { navigationRef } from "./navigationRef";
+
+export default function RootNavigator() {
+
+  return (
+
+    <GestureHandlerRootView
+      style={{ flex: 1 }}
+    >
+
+      <SafeAreaProvider>
+
+        <StatusBar style="light" />
+
+        <NavigationContainer
+          ref={navigationRef}
+          theme={NavigationTheme}
+        >
+
+          <AppStack />
 
         </NavigationContainer>
 
-    </SafeAreaProvider>
+      </SafeAreaProvider>
 
-</GestureHandlerRootView>
+    </GestureHandlerRootView>
+
+  );
+
+}

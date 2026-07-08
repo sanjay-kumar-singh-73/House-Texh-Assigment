@@ -1,9 +1,10 @@
 import React from "react";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 
-import HomeScreen from "@/screens/home/HomeScreen";
-import DiscoverScreen from "@/screens/discover/DiscoverScreen";
-import ProfileScreen from "@/screens/profile/ProfileScreen";
+// import HomeScreen from "@/screens/home/HomeScreen";
+import HomeScreen from "../screens/home/HomeScreen";
+import DiscoverScreen from "../screens/discover/DiscoverScreen";
+import ProfileScreen from "../screens/profile/ProfileScreen";
 
 import CustomTabBar from "./CustomTabBar";
 import { BottomTabParamList } from "./navigationTypes";

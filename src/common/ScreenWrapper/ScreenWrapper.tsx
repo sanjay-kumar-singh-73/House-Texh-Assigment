@@ -7,7 +7,7 @@ import {
   View,
 } from "react-native";
 
-import { Colors } from "@/theme";
+import { Colors } from "../../theme";
 
 interface Props {
   children: React.ReactNode;

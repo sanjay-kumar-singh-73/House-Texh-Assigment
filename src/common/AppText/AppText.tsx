@@ -5,7 +5,7 @@ import {
   StyleSheet,
 } from "react-native";
 
-import { Colors, Typography } from "@/theme";
+import { Colors, Typography } from "../../theme";
 
 interface Props extends TextProps {
   children: React.ReactNode;

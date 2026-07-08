@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "title": "Avengers Endgame",
+    "subtitle": "Marvel Studios",
+    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800",
+    "rating": 9.4,
+    "genres": ["Action", "Sci-Fi", "Adventure"],
+    "duration": "3h 2m"
+  },
+  {
+    "id": "2",
+    "title": "Interstellar",
+    "subtitle": "Christopher Nolan",
+    "poster": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=800",
+    "rating": 9.2,
+    "genres": ["Drama", "Sci-Fi"],
+    "duration": "2h 49m"
+  },
+  {
+    "id": "3",
+    "title": "The Batman",
+    "subtitle": "DC Studios",
+    "poster": "https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?w=800",
+    "rating": 8.8,
+    "genres": ["Action", "Crime"],
+    "duration": "2h 56m"
+  }
+]

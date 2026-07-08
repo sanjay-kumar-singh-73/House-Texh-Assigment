@@ -2,7 +2,7 @@ import React from "react";
 
 import { View } from "react-native";
 
-import AppText from "@/components/common/AppText";
+import AppText from "../../common/AppText";
 
 export default function SplashScreen(){
 
